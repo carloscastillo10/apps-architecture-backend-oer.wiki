@@ -61,16 +61,16 @@
 ### Tabla de casos de uso y su relación con los requerimientos funcionales
 > | <p align="justify">ID</p> | <p align="justify">Nombre</p>                          | <p align="justify">Actor</p> | <p align="justify">ID RF</p>     |
 > |-------------------------- | ------------------------------------------------------ | ---------------------------- | -------------------------------- |
-> | UC001                     | <p align="justify">Visualizar REAS</p>                 | Internauta                   | RF005<br>RF006                   |
-> | UC002                     | <p align="justify">Buscar REAS</p>                     | Internauta                   | RF011                            |
-> | UC003                     | <p align="justify">Obtener REAS de interés</p>         | Internauta                   | RF012                            |
-> | UC004                     | <p align="justify">Descargar REA</p>                   | Internauta                   | RF009                            |
-> | UC005                     | <p align="justify">Compartir REA</p>                   | Internauta                   | RF008                            |
-> | UC006                     | <p align="justify">Valorar REA</p>                     | Internauta                   | RF007                            |
-> | UC007                     | <p align="justify">Administrar REAS personales</p>     | Colaborador                  | RF001<br>RF002<br>RF003<br>RF004 |
-> | UC008                     | <p align="justify">Administrar REAS</p>                | Administrador                | RF013<br>RF014                   |
-> | UC009                     | <p align="justify">Validar autentificación</p>         | ADFS UTPL                    | RF010                            |
-> | UC010                     | <p align="justify">Enviar notificaciones de alerta</p> | Sistema de notificaciones    | RF015                            |
+> | UC-001                    | <p align="justify">Visualizar REAS</p>                 | Internauta                   | RF-005<br>RF-006                   |
+> | UC-002                    | <p align="justify">Buscar REAS</p>                     | Internauta                   | RF-011                            |
+> | UC-003                    | <p align="justify">Obtener REAS de interés</p>         | Internauta                   | RF-012                            |
+> | UC-004                    | <p align="justify">Descargar REA</p>                   | Internauta                   | RF-009                            |
+> | UC-005                    | <p align="justify">Compartir REA</p>                   | Internauta                   | RF-008                            |
+> | UC-006                    | <p align="justify">Valorar REA</p>                     | Internauta                   | RF-007                            |
+> | UC-007                    | <p align="justify">Administrar REAS personales</p>     | Colaborador                  | RF-001<br>RF-002<br>RF-003<br>RF-004 |
+> | UC-008                    | <p align="justify">Administrar REAS</p>                | Administrador                | RF-013<br>RF-014                   |
+> | UC-009                    | <p align="justify">Validar autentificación</p>         | ADFS UTPL                    | RF-010                            |
+> | UC-010                    | <p align="justify">Enviar notificaciones de alerta</p> | Sistema de notificaciones    | RF-015                            |
 
 ---
 ### Diagrama de casos de uso
