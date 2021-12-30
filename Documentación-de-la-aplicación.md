@@ -16,3 +16,23 @@
 ---
 ### Diagrama de contexto:
 > <p align="center"><img src="https://user-images.githubusercontent.com/38107722/147711516-4f2b7638-795c-4613-85eb-9fa6b77b617a.png" alt="Diagrama de contexto" /></p>
+
+---
+### Requerimientos funcionales:
+> | <p align="justify">ID     </p> | <p align="justify">Descripción</p>         |
+> |-------------------------- | ------------------------------------------ |
+> | RF-001                    | <p align="justify">El sistema debe permitir cargar recurso educativo abierto.</p> |
+> | RF-002                    | <p align="justify">El sistema debe permitir que solo se puedan subir archivos de audio, documentos descargables, imágenes, texto/html y video.</p> |
+> | RF-003                    | <p align="justify">El sistema debe colocar en estado "no publicado" al momento de cargar un nuevo recurso.</p> |
+> | RF-004                    | <p align="justify">El sistema debe permitir editar o eliminar un recurso cargado.</p> |
+> | RF-005                    | <p align="justify">El sistema debe permitir visualizar los recursos directamente en la plataforma.</p> |
+> | RF-006                    | <p align="justify">El sistema debe permitir visualizar los recursos por categorías y los mejores calificados.</p> |
+> | RF-007                    | <p align="justify">El sistema debe permitir calificar un recurso a través de estrellas.</p> |
+> | RF-008                    | <p align="justify">El sistema debe permitir a cualquier usuario compartir un recurso en redes sociales.</p> |
+> | RF-009                    | <p align="justify">El sistema debe permitir a cualquier usuario descargar un recurso.</p> |
+> | RF-010                    | <p align="justify">El sistema debe validar que solo el personal UTPL pueda cargar, administrar, calificar y comentar un recurso.</p> |
+> | RF-011                    | <p align="justify">El sistema debe permitir buscar recursos a través de tags, keywords, autor, propietario o fecha de publicación.</p> |
+> | RF-012                    | <p align="justify">El sistema debe genar recomendaciones sobre recursos en base a la búsqueda de un usuario.</p> |
+> | RF-013                    | <p align="justify">El sistema debe permitir que un administrador pueda dar de alta o de baja a un recurso.</p> |
+> | RF-014                    | <p align="justify">El sistema debe permitir a un administrador visualizar estadísticas sobre la interacción de todos los usuarios con los recursos .</p> |
+> | RF-015                    | <p align="justify">El sistema debe notificar al propietario cuando su recurso haya sido calificado, comentado, dado de alta o de baja.</p> |
