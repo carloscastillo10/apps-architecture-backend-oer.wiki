@@ -7,3 +7,8 @@
 ---
 ### Descripción del proyecto:
 > <p align="justify">Para evitar la desintegración de estos recursos, que son de alto valor intelectual para la comunidad educativa y científica, la Universidad Técnica Particular de Loja busca una solución que le permita gestionar la continuidad y permanencia en red de estos recursos que han sido elaborados por nuestra comunidad de estudiantes y docentes, además, con alta escalabilidad a terceras personas que cuenten con la necesidad tanto de acceder, como de publicar contenido, que contando con las licencias respectivas, pueda encontrarse disponible para el acceso al público en general.</p>
+
+---
+### Visionamiento del proyecto:
+> <p align="justify">Para el personal docente y estudiantes de la Universidad Técnica Particular de Loja, que tienen la necesidad de contar con un repositorio de alojamiento de recursos educativos abiertos de manera eficiente y automatizada. Nuestra solución es una aplicación web que permitirá por un lado subir y administrar recursos educativos abiertos, acceder a cualquier recurso que se encuentre publicado, visualizar y recibir recomendaciones de recursos que puedan ser de interés para los usuarios a partir de las búsquedas que han realizado.
+> <p align="justify">Al no contar con un sistema que realice estos procesos, nuestro producto permitirá gestionar por parte de un administrador los recursos educativos abiertos que han sido cargados en la aplicación. Cualquier persona podrá visualizar aquellos recursos que han causado mayor impacto; buscar recursos por categorías, tags y palabras clave, además de poder comentar y compartir los recursos educativos abiertos que sean de su interés.</p>
