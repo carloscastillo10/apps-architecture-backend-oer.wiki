@@ -75,3 +75,13 @@
 ---
 ### Diagrama de casos de uso
 > <p align="center"><img src="https://user-images.githubusercontent.com/38107722/147713715-b6337f53-a07d-45f7-98da-56ade6b6758b.png" alt="Diagrama de casos de uso" /></p>
+
+---
+### Atributos de calidad y su relación con los requerimientos no funcionales
+> | <p align="justify">ID    </p> | <p align="justify">Atributo de calidad</p> | <p align="justify">Descripción</p>         | <p align="justify">ID RNF</p> |
+> |------------------------------ | ------------------------------------------ | ------------------------------------------ | ----------------------------------------- |
+> | AC-001                        | <p align="justify"></p>                    | <p align="justify">El sistema debe ...</p> | RNF-000 |
+> | AC-002                        | <p align="justify"></p>                    | <p align="justify">El sistema debe ...</p> | RNF-000 |
+> | AC-003                        | <p align="justify"></p>                    | <p align="justify">El sistema debe ...</p> | RNF-000 |
+> | AC-004                        | <p align="justify"></p>                    | <p align="justify">El sistema debe ...</p> | RNF-000 |
+> | AC-005                        | <p align="justify"></p>                    | <p align="justify">El sistema debe ...</p> | RNF-000 |
