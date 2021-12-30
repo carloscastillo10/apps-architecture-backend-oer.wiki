@@ -41,11 +41,11 @@
 ### Requerimientos no funcionales
 > | <p align="justify">ID</p> | <p align="justify">Descripción</p>         |
 > |-------------------------- | ------------------------------------------ |
-> | RNF-001                   | <p align="justify">El sistema debe ...</p> |
-> | RNF-002                   | <p align="justify">El sistema debe ...</p> |
-> | RNF-003                   | <p align="justify">El sistema debe ...</p> |
-> | RNF-004                   | <p align="justify">El sistema debe ...</p> |
-> | RNF-005                   | <p align="justify">El sistema debe ...</p> |
+> | <p>RNF-001<p>             | <p align="justify">El sistema debe ...</p> |
+> | <p>RNF-002<p>             | <p align="justify">El sistema debe ...</p> |
+> | <p>RNF-003<p>             | <p align="justify">El sistema debe ...</p> |
+> | <p>RNF-004<p>             | <p align="justify">El sistema debe ...</p> |
+> | <p>RNF-005<p>             | <p align="justify">El sistema debe ...</p> |
 
 ---
 ### Tabla de actores
@@ -59,18 +59,18 @@
 
 ---
 ### Tabla de casos de uso y su relación con los requerimientos funcionales
-> | <p align="justify">ID</p> | <p align="justify">Nombre</p>                          | <p align="justify">Actor</p> | <p align="justify">ID RF</p>     |
-> |-------------------------- | ------------------------------------------------------ | ---------------------------- | -------------------------------- |
-> | UC-001                    | <p align="justify">Visualizar REAS</p>                 | Internauta                   | RF-005<br>RF-006                   |
-> | UC-002                    | <p align="justify">Buscar REAS</p>                     | Internauta                   | RF-011                            |
-> | UC-003                    | <p align="justify">Obtener REAS de interés</p>         | Internauta                   | RF-012                            |
-> | UC-004                    | <p align="justify">Descargar REA</p>                   | Internauta                   | RF-009                            |
-> | UC-005                    | <p align="justify">Compartir REA</p>                   | Internauta                   | RF-008                            |
-> | UC-006                    | <p align="justify">Valorar REA</p>                     | Internauta                   | RF-007                            |
-> | UC-007                    | <p align="justify">Administrar REAS personales</p>     | Colaborador                  | RF-001<br>RF-002<br>RF-003<br>RF-004 |
-> | UC-008                    | <p align="justify">Administrar REAS</p>                | Administrador                | RF-013<br>RF-014                   |
-> | UC-009                    | <p align="justify">Validar autentificación</p>         | ADFS UTPL                    | RF-010                            |
-> | UC-010                    | <p align="justify">Enviar notificaciones de alerta</p> | Sistema de notificaciones    | RF-015                            |
+> | <p align="justify">ID</p> | <p align="justify">Nombre</p>   | <p align="justify">Actor</p> | <p align="justify">ID RF</p>         |
+> |-------------------------- | ------------------------------- | ---------------------------- | ------------------------------------ |
+> | UC-001                    | Visualizar REAS                 | Internauta                   | RF-005<br>RF-006                     |
+> | UC-002                    | Buscar REAS                     | Internauta                   | RF-011                               |
+> | UC-003                    | Obtener REAS de interés         | Internauta                   | RF-012                               |
+> | UC-004                    | Descargar REA                   | Internauta                   | RF-009                               |
+> | UC-005                    | Compartir REA                   | Internauta                   | RF-008                               |
+> | UC-006                    | Valorar REA                     | Internauta                   | RF-007                               |
+> | UC-007                    | Administrar REAS personales     | Colaborador                  | RF-001<br>RF-002<br>RF-003<br>RF-004 |
+> | UC-008                    | Administrar REAS                | Administrador                | RF-013<br>RF-014                     |
+> | UC-009                    | Validar autentificación         | ADFS UTPL                    | RF-010                               |
+> | UC-010                    | Enviar notificaciones de alerta | Sistema de notificaciones    | RF-015                               |
 
 ---
 ### Diagrama de casos de uso
@@ -80,8 +80,8 @@
 ### Atributos de calidad y su relación con los requerimientos no funcionales
 > | <p align="justify">ID</p> | <p align="justify">Atributo de calidad</p> | <p align="justify">Descripción</p>         | <p align="justify">ID RNF</p> |
 > |-------------------------- | ------------------------------------------ | ------------------------------------------ | --------------------------------------------- |
-> | AC-001                    | <p align="justify"></p>                    | <p align="justify">El sistema debe ...</p> | RNF-000 |
-> | AC-002                    | <p align="justify"></p>                    | <p align="justify">El sistema debe ...</p> | RNF-000 |
-> | AC-003                    | <p align="justify"></p>                    | <p align="justify">El sistema debe ...</p> | RNF-000 |
-> | AC-004                    | <p align="justify"></p>                    | <p align="justify">El sistema debe ...</p> | RNF-000 |
-> | AC-005                    | <p align="justify"></p>                    | <p align="justify">El sistema debe ...</p> | RNF-000 |
+> | <p>AC-001</p>             | <p align="justify"></p>                    | <p align="justify">El sistema debe ...</p> | <p>RNF-000</p> |
+> | <p>AC-002</p>             | <p align="justify"></p>                    | <p align="justify">El sistema debe ...</p> | <p>RNF-000</p> |
+> | <p>AC-003</p>             | <p align="justify"></p>                    | <p align="justify">El sistema debe ...</p> | <p>RNF-000</p> |
+> | <p>AC-004</p>             | <p align="justify"></p>                    | <p align="justify">El sistema debe ...</p> | <p>RNF-000</p> |
+> | <p>AC-005</p>             | <p align="justify"></p>                    | <p align="justify">El sistema debe ...</p> | <p>RNF-000</p> |
