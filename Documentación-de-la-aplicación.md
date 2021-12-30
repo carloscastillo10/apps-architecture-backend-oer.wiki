@@ -1,1 +1,5 @@
-Welcome to the appsArchitecture-backend-oer wiki!
+<h1 align="center">REPOSITORIO DE RECURSOS EDUCATIVOS ABIERTOS DE LA UTPL</h1>
+
+### Problemática:
+> <p align="justify">En la actualidad los Recursos Educativos Abiertos manejados por docentes y estudiantes en la Universidad Técnica Particular de Loja toman un rumbo incierto tras la finalización de actividades académicas de ciclo, esto se debe a la discontinuidad que una asignatura pueda tomar, así como, el cambio de docentes que impartan estas, todo este cúmulo de escenarios generan la pérdida de la continuidad de aprendizaje que estos recursos habían generado a estudiantes que sí pudieron contar con ellos, finalizando en una desintegración de la información.</p>
+> <p align="center"><img src="https://user-images.githubusercontent.com/38107722/147707292-62490037-57b8-48a8-b160-0096975802c9.jpg" alt="Problemática" height="400"/> </p>
