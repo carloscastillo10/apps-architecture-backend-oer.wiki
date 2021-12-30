@@ -71,3 +71,7 @@
 > | UC008                     | <p align="justify">Administrar REAS</p>                | Administrador                | RF013<br>RF014                   |
 > | UC009                     | <p align="justify">Validar autentificación</p>         | ADFS UTPL                    | RF010                            |
 > | UC010                     | <p align="justify">Enviar notificaciones de alerta</p> | Sistema de notificaciones    | RF015                            |
+
+---
+### Diagrama de casos de uso
+> <p align="center"><img src="https://user-images.githubusercontent.com/38107722/147713715-b6337f53-a07d-45f7-98da-56ade6b6758b.png" alt="Diagrama de casos de uso" /></p>
