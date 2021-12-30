@@ -19,7 +19,7 @@
 
 ---
 ### Requerimientos funcionales
-> | <p align="justify">ID     </p> | <p align="justify">Descripción</p>         |
+> | <p align="justify">ID      </p> | <p align="justify">Descripción</p>         |
 > |------------------------------- | ------------------------------------------ |
 > | RF-001                         | <p align="justify">El sistema debe permitir cargar recurso educativo abierto.</p> |
 > | RF-002                         | <p align="justify">El sistema debe permitir que solo se puedan subir archivos de audio, documentos descargables, imágenes, texto/html y video.</p> |
