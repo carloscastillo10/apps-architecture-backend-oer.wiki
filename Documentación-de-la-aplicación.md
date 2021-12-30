@@ -56,3 +56,18 @@
 > | Administrador                       | <p align="justify">Persona encargada de gestionar todos los recursos y opciones de la plataforma.</p> | Administrador |
 > | Sistema de autentificación de la UTPL | <p align="justify">Sistema externo encargado de la autenticación de los usuarios de tipo colaborador o administrador.</p> | ADFS UTPL |
 > | Sistema de notificaciones | <p align="justify">Sistema externo encargado de notificar cuando un recurso ha sido valorado y cuando un recurso ha sido dado de alta o de baja por parte del administrador.</p> | Sistema de notificaciones |
+
+---
+### Tabla de casos de uso y su relación con los requerimientos funcionales
+> | <p align="justify">ID</p> | <p align="justify">Nombre</p>                          | <p align="justify">Actor</p> | <p align="justify">ID RF</p>     |
+> |-------------------------- | ------------------------------------------------------ | ---------------------------- | -------------------------------- |
+> | UC001                     | <p align="justify">Visualizar REAS</p>                 | Internauta                   | RF005<br>RF006                   |
+> | UC002                     | <p align="justify">Buscar REAS</p>                     | Internauta                   | RF011                            |
+> | UC003                     | <p align="justify">Obtener REAS de interés</p>         | Internauta                   | RF012                            |
+> | UC004                     | <p align="justify">Descargar REA</p>                   | Internauta                   | RF009                            |
+> | UC005                     | <p align="justify">Compartir REA</p>                   | Internauta                   | RF008                            |
+> | UC006                     | <p align="justify">Valorar REA</p>                     | Internauta                   | RF007                            |
+> | UC007                     | <p align="justify">Administrar REAS personales</p>     | Colaborador                  | RF001<br>RF002<br>RF003<br>RF004 |
+> | UC008                     | <p align="justify">Administrar REAS</p>                | Administrador                | RF013<br>RF014                   |
+> | UC009                     | <p align="justify">Validar autentificación</p>         | ADFS UTPL                    | RF010                            |
+> | UC010                     | <p align="justify">Enviar notificaciones de alerta</p> | Sistema de notificaciones    | RF015                            |
