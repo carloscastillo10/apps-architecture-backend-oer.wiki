@@ -38,7 +38,7 @@
 > | RF-015                        | <p align="justify">El sistema debe notificar al propietario cuando su recurso haya sido calificado, comentado, dado de alta o de baja.</p> |
 
 ---
-### Requerimientos no funcionales:
+### Requerimientos no funcionales
 > | <p align="justify">ID    </p> | <p align="justify">Descripción</p>         |
 > |------------------------------ | ------------------------------------------ |
 > | RNF-001                       | <p align="justify">El sistema debe ...</p> |
@@ -46,3 +46,13 @@
 > | RNF-003                       | <p align="justify">El sistema debe ...</p> |
 > | RNF-004                       | <p align="justify">El sistema debe ...</p> |
 > | RNF-005                       | <p align="justify">El sistema debe ...</p> |
+
+---
+### Tabla de actores
+> | <p align="justify">Actor</p>        | <p align="justify">Atributos y responsabilidades</p> | <p align="justify">Título/Denominación</p> |
+> |------------------------------------ | ----------------------------------------------------- | ----------------------------------------- |
+> | Internauta                          | <p align="justify">Persona que navegará y consumirá los recursos.</p>                                 | Internauta |
+> | Docente / Estudiante                | <p align="justify">Personal de la UTPL encargada de subir los recursos a la plataforma.</p>           | Colaborador |
+> | Administrador                       | <p align="justify">Persona encargada de gestionar todos los recursos y opciones de la plataforma.</p> | Administrador |
+> | Sistema de autentificación de la UTPL | <p align="justify">Sistema externo encargado de la autenticación de los usuarios de tipo colaborador o administrador.</p> | ADFS UTPL |
+> | Sistema de notificaciones | <p align="justify">Sistema externo encargado de notificar cuando un recurso ha sido valorado y cuando un recurso ha sido dado de alta o de baja por parte del administrador.</p> | Sistema de notificaciones |
