@@ -41,11 +41,15 @@
 ### Requerimientos no funcionales
 > | <p align="justify">ID</p> | <p align="justify">Descripción</p>         |
 > |-------------------------- | ------------------------------------------ |
-> | <p>RNF-001<p>             | <p align="justify">El sistema debe ...</p> |
-> | <p>RNF-002<p>             | <p align="justify">El sistema debe ...</p> |
-> | <p>RNF-003<p>             | <p align="justify">El sistema debe ...</p> |
-> | <p>RNF-004<p>             | <p align="justify">El sistema debe ...</p> |
-> | <p>RNF-005<p>             | <p align="justify">El sistema debe ...</p> |
+> | <p>RNF-001<p>             | <p align="justify">El sistema debe estar disponible los 365 días del año, las 24 horas del día.</p> |
+> | <p>RNF-002<p>             | <p align="justify">El sistema debe funcionar sólo a través de exploradores de internet. Los exploradores compatibles para esta aplicación son: Google Chrome versión, Firefox, Internet Explorer 11 o superior, Safari y cualquier otro navegador que soporte HTML5. Debe ser responsiva.</p> |
+> | <p>RNF-003<p>             | <p align="justify">El sistema debe contener un diseño manejable y la documentación detallada de todos los cambios harán sencillo el mantenimiento de la aplicación.</p> |
+> | <p>RNF-004<p>             | <p align="justify">El sistema debe ser ejecutado de manera transparente en diferentes plataformas en caso fuera necesaria la migración de sistema operativo, base de datos o tecnología de equipos.</p> |
+> | <p>RNF-005<p>             | <p align="justify">El sistema debe mantener su buen funcionamiento y rendimiento tras los cambios o crecimiento que pueda aplicársele a lo largo de su ciclo de vida.</p> |
+> | <p>RNF-006<p>             | <p align="justify">El sistema debe realizar pruebas de carga bajo demanda esperada y también en condiciones de sobrecarga (picos en la demanda).</p> |
+> | <p>RNF-007<p>             | <p align="justify">El sistema debe contar con autonomía para el manejo de errores cuando se enfrenta a la sobrecarga</p> |
+
+
 
 ---
 ### Tabla de actores
