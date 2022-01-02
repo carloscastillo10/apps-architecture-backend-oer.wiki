@@ -84,8 +84,9 @@
 ### Atributos de calidad y su relación con los requerimientos no funcionales
 > | <p align="justify">ID</p> | <p align="justify">Atributo de calidad</p> | <p align="justify">Descripción</p>         | <p align="justify">ID RNF</p> |
 > |-------------------------- | ------------------------------------------ | ------------------------------------------ | --------------------------------------------- |
-> | <p>AC-001</p>             | <p align="justify"></p>                    | <p align="justify">El sistema debe ...</p> | <p>RNF-000</p> |
-> | <p>AC-002</p>             | <p align="justify"></p>                    | <p align="justify">El sistema debe ...</p> | <p>RNF-000</p> |
-> | <p>AC-003</p>             | <p align="justify"></p>                    | <p align="justify">El sistema debe ...</p> | <p>RNF-000</p> |
-> | <p>AC-004</p>             | <p align="justify"></p>                    | <p align="justify">El sistema debe ...</p> | <p>RNF-000</p> |
-> | <p>AC-005</p>             | <p align="justify"></p>                    | <p align="justify">El sistema debe ...</p> | <p>RNF-000</p> |
+> | <p>AC-001</p>             | <p align="justify">Disponibilidad</p>      | <p align="justify">El sistema debe encontrarse funcional y trabajar durante 365d/24h</p> | <p>RNF-001</p> |
+> | <p>AC-002</p>             | <p align="justify">Compatibilidad</p>      | <p align="justify">El sistema debe permitir intercambiar información o garantizar su ejecución en un mismo entorno hardware/software</p> | <p>RNF-002</p> |
+> | <p>AC-003</p>             | <p align="justify">Mantenibilidad</p>      | <p align="justify">El sistema debe presentar la capacidad de ser modificado eficientemente, ante errores y/o necesidades evolutivas</p> | <p>RNF-003</p> |
+> | <p>AC-004</p>             | <p align="justify">Portabilidad</p>        | <p align="justify">El sistema debe contener atributos que le permitan ser instalados, reemplazados o eliminados (manuales,guías,ejecutables)</p> | <p>RNF-004</p> |
+> | <p>AC-005</p>             | <p align="justify">Escalabilidad</p>       | <p align="justify">El sistema debe funcionar de manera adecuada cuando se presenten cambios en la demanda o carga del mismo</p> | <p>RNF-005</p> |
+> | <p>AC-006</p>             | <p align="justify">Eficiencia desempeño</p>| <p align="justify">El sistema debe desempeñarse de manera adecuada en determinadas condiciones y bajo una cantidad de recursos utilizados</p> | <p>RNF-006 / RNF-007</p> |
