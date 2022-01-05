@@ -63,10 +63,10 @@
 
 ### 4. Condiciones previas
 > #### 3.1. Rendimiento
-> <p align="justify">El sistema debe responder ante cualquier solicitud con el contenido requerido hasta en un tiempo máximo de 500ms.</p>
+> <p align="justify">El <b><em>colaborador</em></b> debe haber iniciado sesión con su cuenta UTPL en el sistema.</p>
 
 ### 5. Condiciones de salida
-> <p align="justify">El <b><em>colaborador</em></b> debe haber iniciado sesión con su cuenta UTPL en el sistema.</p>
+> <p align="justify"></p>
 
 ### 6. Puntos de extensión
 > Ninguno
