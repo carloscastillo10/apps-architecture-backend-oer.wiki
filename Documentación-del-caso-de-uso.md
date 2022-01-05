@@ -66,7 +66,7 @@
 > <p align="justify">El <b><em>colaborador</em></b> debe haber iniciado sesión con su cuenta UTPL en el sistema.</p>
 
 ### 5. Condiciones de salida
-> <p align="justify"></p>
+> <p align="justify">Al finalizar el caso de uso, el <b><em>colaborador</em></b>debe haber podido visualizar sus recursos, ver información de un recurso en específico o haber podido crear, editar o eliminar un recurso. O la solicitud de listar recursos o crear, editar o eliminar recursos no tuvo éxito y el sistema regresa al menú principal y no realiza ningún cambio en el dashboard de recursos del colaborador.</p>
 
 ### 6. Puntos de extensión
 > Ninguno
